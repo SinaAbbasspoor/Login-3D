@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #a6998a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Login-Container {
+    background: #534534;
+    width: 320px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 5px 5px 15px springgreen, -5px -5px 15px springgreen, inset 5px 5px 15px #ffe07cd2, inset -5px -5px 15px #ffe07cd2;
+    border-radius: 10px;
+}
+
+.Login-Container h1 {
+    font-size: 2rem;
+    color: rgb(255, 215, 83);
+    margin: 0 0 20px 0;
+    text-transform: capitalize;
+}
+
+.Form-Group {
+    position: relative;
+    margin: 20px 0 20px 0;
+}
+
+.Form-Group input {
+    background: #a6998a;
+    color: aquamarine;
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    box-shadow: inset 8px 8px 16px rgb(255, 255, 120), inset -8px -8px 16px rgb(255, 188, 64);
+    transition: all 03.s ease;
+}
+
+/*.Form-Group label {}*/
+
+.Login-Btn {
+    background: rgb(255, 223, 82);
+    color: rgb(53, 46, 33);
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 3px 3px 8px #ffc355, -3px -3px 8px #ffc355, inset 8px 8px 16px rgb(255, 188, 64), inset -8px -8px 16px rgb(244, 255, 91);
+}
+
+.Login-Btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 5px 5px 10px rgb(255, 226, 97), -5px -5px 10px rgb(255, 226, 97);
+}
